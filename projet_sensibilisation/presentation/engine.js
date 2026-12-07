@@ -158,8 +158,10 @@
         ty = Math.min(0, Math.max(1 - s, 0.5 - cy * s));
       }
       cam.style.transform = "translate(" + tx * 100 + "%," + ty * 100 + "%) scale(" + s + ")";
-      // encadrés
-      var bs = state === "idle" ? [] : active(clip.boxes, t);
+      // encadrés : affichés uniquement pendant un arrêt sur image, quand l'image est figée.
+      // Dès que la vidéo repart, le contenu bouge (défilement du chat) et le cadre ne serait plus aligné.
+      var frozen = state === "hold" || (state === "paused" && (clip.holds || []).some(function (h) { return Math.abs(t - h.at) < 0.15; }));
+      var bs = frozen ? active(clip.boxes, t) : [];
       var key = bs.map(function (b) { return b.label; }).join("|") + "@" + s;
       if (boxes.getAttribute("data-key") !== key) {
         boxes.setAttribute("data-key", key);

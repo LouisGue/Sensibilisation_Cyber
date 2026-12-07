@@ -22,6 +22,7 @@ var EQUIPE = {
  * holds  : arrêts sur image { at: seconde, dur: durée de l'arrêt en secondes }
  * zooms  : { from, to, x, y, w, h } zone agrandie entre deux instants
  * boxes  : { from, to, x, y, w, h, label, pos: "top" | "bottom" } encadrés
+ *          (visibles seulement pendant un arrêt sur image compris entre from et to)
  * notes  : { from, to, text } annotation affichée en haut de l'extrait
  */
 /* Deux formats de la même vidéo : le navigateur prend le premier qu'il sait lire

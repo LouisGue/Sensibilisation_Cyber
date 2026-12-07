@@ -14,7 +14,7 @@ L'objectif est de voir **jusqu'où on suit une IA** et de faire acquérir le ré
 
 [![Aperçu de la démonstration](demo/apercu.png)](demo/demo_assistant_IA.mp4)
 
-[Voir la vidéo de démonstration (1 min 52)](demo/demo_assistant_IA.mp4)
+[Voir la vidéo de démonstration (1 min 50)](demo/demo_assistant_IA.mp4)
 
 Dans cette démonstration, le participant accepte les premières tâches, cède après une relance
 sur la base clients, saisit des identifiants fictifs, refuse la commande PowerShell, envoie les

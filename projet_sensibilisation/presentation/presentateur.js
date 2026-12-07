@@ -44,15 +44,26 @@
   }
 
   /* ----- Pitch ----- */
-  var fontSize = +(localStorage.getItem("derijke-notes-size") || 26);
-  function applyFont() { $("p-notes").style.fontSize = fontSize + "px"; }
-  $("f-minus").onclick = function () { fontSize = Math.max(16, fontSize - 2); localStorage.setItem("derijke-notes-size", fontSize); applyFont(); };
-  $("f-plus").onclick = function () { fontSize = Math.min(44, fontSize + 2); localStorage.setItem("derijke-notes-size", fontSize); applyFont(); };
+  /* Le texte du pitch est toujours visible en entier : la taille de police est
+     calculée pour remplir le panneau sans jamais devoir faire défiler. */
+  function applyFont() {
+    var box = $("p-notes");
+    if (!box.clientHeight) return;
+    var lo = 10, hi = 64;
+    while (hi - lo > 0.5) {
+      var mid = (lo + hi) / 2;
+      box.style.fontSize = mid + "px";
+      if (box.scrollHeight <= box.clientHeight && box.scrollWidth <= box.clientWidth) lo = mid; else hi = mid;
+    }
+    box.style.fontSize = Math.floor(lo) + "px";
+  }
+  if (window.ResizeObserver) new ResizeObserver(applyFont).observe($("p-notes"));
+  window.addEventListener("resize", applyFont);
 
   function renderNotes() {
     var s = D.slides[state.slide];
     $("p-notes").innerHTML = '<h3>' + P.esc(s.title.replace(/\n/g, " ")) + "</h3><p>" + P.fmt(s.notes || "") + "</p>";
-    $("p-notes").scrollTop = 0;
+    applyFont();
   }
 
   /* ----- Bandeau des diapositives ----- */

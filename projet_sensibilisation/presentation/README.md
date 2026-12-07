@@ -44,7 +44,7 @@ Sur la vue audience, un clic sur la vidéo lance ou met en pause l'extrait.
 
 ## Vue présentateur
 
-- **Pitch** de la diapositive en cours, avec des repères « Lancer l'extrait » ; boutons A- et A+ pour la taille du texte.
+- **Pitch** de la diapositive en cours, avec des repères « Lancer l'extrait » ; le texte est toujours affiché en entier, sa taille s'ajuste automatiquement à la place disponible.
 - **Chronomètre** : temps écoulé, objectif total, temps passé sur la diapositive par rapport au temps conseillé, et indicateur « Avance », « Dans les temps » ou « Retard ». Il démarre au premier changement de diapositive, ou avec le bouton Démarrer.
 - **Vidéo** : état de l'extrait en cours (lecture, arrêt sur image, pause, terminé), position, annotation affichée, et boutons Lancer, Pause, Rejouer.
 - **Aperçu** de la diapositive affichée et de la suivante, et frise cliquable de toutes les diapositives.

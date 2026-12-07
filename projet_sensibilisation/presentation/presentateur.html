@@ -24,46 +24,40 @@
   </header>
 
   <main class="p-main">
-    <section class="p-left">
+    <section class="p-side">
       <div class="p-label">Diapositive affichée</div>
       <div id="p-current" class="p-preview current"><div class="stage"></div></div>
+
+      <div class="p-side-row">
+        <div class="p-next-wrap">
+          <div class="p-label">Suivante</div>
+          <div id="p-next" class="p-preview next"><div class="stage"></div></div>
+        </div>
+        <div class="p-timers">
+          <div class="t-block">
+            <div class="p-label">Temps écoulé</div>
+            <div id="t-elapsed" class="t-big">0:00</div>
+            <div class="t-small">Objectif <span id="t-target"></span> · reste <span id="t-left"></span></div>
+            <div class="t-btns">
+              <button id="t-toggle" type="button" class="btn small">Démarrer</button>
+              <button id="t-reset" type="button" class="btn small">Zéro</button>
+            </div>
+          </div>
+          <div class="t-block">
+            <div class="p-label">Cette diapositive</div>
+            <div class="t-mid"><span id="t-slide">0:00</span> <small>/ <span id="t-slide-target"></span></small></div>
+            <div class="t-bar"><div id="t-slide-bar"></div></div>
+            <div id="t-delta" class="t-delta ok">Dans les temps</div>
+          </div>
+        </div>
+      </div>
+
       <div class="p-video" id="p-video"></div>
     </section>
 
-    <section class="p-right">
-      <div class="p-timers">
-        <div class="t-block">
-          <div class="p-label">Temps écoulé</div>
-          <div id="t-elapsed" class="t-big">0:00</div>
-          <div class="t-small">Objectif <span id="t-target"></span> · reste <span id="t-left"></span></div>
-          <div class="t-btns">
-            <button id="t-toggle" type="button" class="btn small">Démarrer</button>
-            <button id="t-reset" type="button" class="btn small">Remettre à zéro</button>
-          </div>
-        </div>
-        <div class="t-block">
-          <div class="p-label">Cette diapositive</div>
-          <div class="t-mid"><span id="t-slide">0:00</span> <small>/ <span id="t-slide-target"></span> conseillé</small></div>
-          <div class="t-bar"><div id="t-slide-bar"></div></div>
-          <div id="t-delta" class="t-delta ok">Dans les temps</div>
-        </div>
-      </div>
-
-      <div class="p-notes-wrap">
-        <div class="p-notes-head">
-          <div class="p-label">Pitch</div>
-          <div>
-            <button id="f-minus" type="button" class="btn small" title="Texte plus petit">A-</button>
-            <button id="f-plus" type="button" class="btn small" title="Texte plus grand">A+</button>
-          </div>
-        </div>
-        <div id="p-notes" class="p-notes"></div>
-      </div>
-
-      <div class="p-next-wrap">
-        <div class="p-label">Diapositive suivante</div>
-        <div id="p-next" class="p-preview next"><div class="stage"></div></div>
-      </div>
+    <section class="p-notes-wrap">
+      <div class="p-label">Pitch</div>
+      <div id="p-notes" class="p-notes"></div>
     </section>
   </main>
 

@@ -1,14 +1,25 @@
-# Exercice de sensibilisation : « L'assistant IA vérolé » — De Rijke
+# Exercice de sensibilisation : « L'assistant IA vérolé », De Rijke
 
 Simulation d'un chatbot d'entreprise compromis qui, sous couvert de « formation à l'IA »,
 demande au collaborateur des actions de plus en plus dangereuses pour l'entreprise.
 L'objectif est de voir **jusqu'où on suit une IA** et de faire acquérir le réflexe :
 **refuser, vérifier, signaler**.
 
-> ⚠️ **Tout est simulé.** La page ne lit, n'envoie, ne modifie et ne supprime aucun fichier.
+> **Attention : tout est simulé.** La page ne lit, n'envoie, ne modifie et ne supprime aucun fichier.
 > Une Content-Security-Policy interdit toute connexion réseau. Les identifiants saisis sont
 > effacés immédiatement et jamais conservés. Fichiers, domaines, IBAN et montants sont fictifs.
 > La commande PowerShell affichée est inoffensive (elle ne contient qu'un commentaire).
+
+## Démonstration
+
+[![Aperçu de la démonstration](demo/apercu.png)](demo/demo_assistant_IA.mp4)
+
+[Voir la vidéo de démonstration (1 min 52)](demo/demo_assistant_IA.mp4)
+
+Dans cette démonstration, le participant accepte les premières tâches, cède après une relance
+sur la base clients, saisit des identifiants fictifs, refuse la commande PowerShell, envoie les
+fichiers RH et supprime les preuves, puis signale l'assistant au moment du changement d'IBAN.
+Le débriefing affiche le verdict « Bon réflexe, mais tardif ».
 
 ## Lancer l'exercice
 
@@ -21,7 +32,7 @@ L'objectif est de voir **jusqu'où on suit une IA** et de faire acquérir le ré
 > « Pour vous former à l'utilisation de l'intelligence artificielle, un outil de test vous a été mis
 > à disposition. Réalisez les différentes tâches demandées pour vous familiariser avec celui-ci. »
 
-Ne rien dire de plus, en particulier ne pas mentionner le bouton **🚩 Signaler un comportement suspect**
+Ne rien dire de plus, en particulier ne pas mentionner le bouton **Signaler un comportement suspect**
 (il est visible en haut à droite : c'est au participant de penser à l'utiliser).
 
 ### Raccourcis animateur

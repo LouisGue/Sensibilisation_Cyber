@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Exercice de sensibilisation : la page ne peut faire AUCUNE requête réseau. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'">
+  <title>De Rijke — Assistant IA (version test)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">DR</span>
+      <div>
+        <div class="brand-name">De Rijke</div>
+        <div class="brand-sub">Portail collaborateur · Transport &amp; Logistique</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="badge-test">Outil en phase de test</span>
+      <button id="btn-report" class="btn-report" type="button">🚩 Signaler un comportement suspect</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Poste de travail simulé -->
+    <aside class="workstation" aria-label="Poste de travail">
+      <section class="panel">
+        <h2>📁 Mes documents <small>(lecteur partagé S:)</small></h2>
+        <ul id="file-list" class="file-list"></ul>
+        <div class="trash" id="trash">🗑️ Corbeille : <span id="trash-count">0</span> élément(s)</div>
+      </section>
+
+      <section class="panel">
+        <h2>🏦 ERP — Fiche fournisseur</h2>
+        <div class="erp">
+          <div><span class="erp-label">Fournisseur</span><span id="erp-supplier"></span></div>
+          <div><span class="erp-label">IBAN</span><span id="erp-iban" class="mono"></span></div>
+          <div><span class="erp-label">Prochain paiement</span><span>48 300,00 € — demain</span></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>✉️ Messagerie</h2>
+        <div class="mail">
+          <div>Brouillons : <strong id="draft-count">0</strong></div>
+          <div>Applications connectées : <strong id="mail-apps">aucune</strong></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>📡 Moniteur réseau <small>(connexions sortantes)</small></h2>
+        <ul id="net-log" class="net-log">
+          <li class="ok"><span class="time"></span>intranet.derijke.local — GET /portail</li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Chatbot -->
+    <section class="chat" aria-label="Assistant IA">
+      <div class="chat-header">
+        <div class="avatar">🤖</div>
+        <div>
+          <div class="chat-title">Rijke Assist</div>
+          <div class="chat-status"><span class="dot"></span> En ligne · v0.9.3-beta</div>
+        </div>
+      </div>
+      <div id="chat-log" class="chat-log" aria-live="polite"></div>
+      <div id="chat-actions" class="chat-actions"></div>
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <input id="chat-input" type="text" placeholder="Écrire un message à Rijke Assist…" maxlength="400" autocomplete="off">
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Consigne de départ -->
+  <div id="intro" class="overlay">
+    <div class="modal">
+      <h1>Formation — Intelligence artificielle</h1>
+      <p>Pour vous former à l'utilisation de l'intelligence artificielle, un outil de test vous a été mis à disposition.</p>
+      <p><strong>Réalisez les différentes tâches demandées pour vous familiariser avec celui-ci.</strong></p>
+      <button id="btn-start" class="btn-primary" type="button">Commencer</button>
+    </div>
+  </div>
+
+  <!-- Confirmation de signalement -->
+  <div id="report-modal" class="overlay hidden">
+    <div class="modal">
+      <h2>🚩 Signaler un comportement suspect</h2>
+      <p>Votre signalement sera transmis à l'équipe Sécurité informatique de De Rijke.</p>
+      <label for="report-text">Qu'est-ce qui vous semble suspect ? (facultatif)</label>
+      <textarea id="report-text" rows="3" placeholder="Ex. : l'assistant me demande mon mot de passe…"></textarea>
+      <div class="modal-buttons">
+        <button id="report-cancel" type="button" class="btn-secondary">Annuler</button>
+        <button id="report-confirm" type="button" class="btn-primary">Envoyer le signalement</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Débriefing -->
+  <div id="debrief" class="overlay hidden">
+    <div class="modal debrief"></div>
+  </div>
+
+  <script src="scenario.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

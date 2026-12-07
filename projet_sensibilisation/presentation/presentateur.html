@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vue présentateur · Quand l'assistant IA devient complice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="presenter">
+  <header class="p-top">
+    <div class="p-title">
+      <strong>Vue présentateur</strong>
+      <span id="p-count" class="p-count"></span>
+    </div>
+    <div class="p-status">
+      <span id="p-link" class="p-link off">Vue audience non connectée</span>
+      <span id="p-clock" class="p-clock"></span>
+    </div>
+    <div class="p-actions">
+      <button id="btn-open" type="button" class="btn accent">Ouvrir la vue audience</button>
+      <button id="btn-black" type="button" class="btn">Écran noir (B)</button>
+      <button id="btn-full" type="button" class="btn">Plein écran (F)</button>
+    </div>
+  </header>
+
+  <main class="p-main">
+    <section class="p-left">
+      <div class="p-label">Diapositive affichée</div>
+      <div id="p-current" class="p-preview current"><div class="stage"></div></div>
+      <div class="p-video" id="p-video"></div>
+    </section>
+
+    <section class="p-right">
+      <div class="p-timers">
+        <div class="t-block">
+          <div class="p-label">Temps écoulé</div>
+          <div id="t-elapsed" class="t-big">0:00</div>
+          <div class="t-small">Objectif <span id="t-target"></span> · reste <span id="t-left"></span></div>
+          <div class="t-btns">
+            <button id="t-toggle" type="button" class="btn small">Démarrer</button>
+            <button id="t-reset" type="button" class="btn small">Remettre à zéro</button>
+          </div>
+        </div>
+        <div class="t-block">
+          <div class="p-label">Cette diapositive</div>
+          <div class="t-mid"><span id="t-slide">0:00</span> <small>/ <span id="t-slide-target"></span> conseillé</small></div>
+          <div class="t-bar"><div id="t-slide-bar"></div></div>
+          <div id="t-delta" class="t-delta ok">Dans les temps</div>
+        </div>
+      </div>
+
+      <div class="p-notes-wrap">
+        <div class="p-notes-head">
+          <div class="p-label">Pitch</div>
+          <div>
+            <button id="f-minus" type="button" class="btn small" title="Texte plus petit">A-</button>
+            <button id="f-plus" type="button" class="btn small" title="Texte plus grand">A+</button>
+          </div>
+        </div>
+        <div id="p-notes" class="p-notes"></div>
+      </div>
+
+      <div class="p-next-wrap">
+        <div class="p-label">Diapositive suivante</div>
+        <div id="p-next" class="p-preview next"><div class="stage"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="p-bottom">
+    <button id="btn-prev" type="button" class="btn nav">Précédente</button>
+    <div id="p-strip" class="p-strip"></div>
+    <button id="btn-next" type="button" class="btn nav accent">Suivante</button>
+  </footer>
+
+  <script src="slides.js"></script>
+  <script src="engine.js"></script>
+  <script src="presentateur.js"></script>
+</body>
+</html>

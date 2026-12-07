@@ -63,6 +63,18 @@
   function renderNotes() {
     var s = D.slides[state.slide];
     $("p-notes").innerHTML = '<h3>' + P.esc(s.title.replace(/\n/g, " ")) + "</h3><p>" + P.fmt(s.notes || "") + "</p>";
+    // Les repères « Lancer l'extrait N » deviennent des boutons qui lancent l'extrait sur la vue audience.
+    $("p-notes").querySelectorAll(".cue").forEach(function (cue) {
+      var m = /extrait\s+(\d+)/i.exec(cue.textContent);
+      var id = m && s.clips ? s.clips[+m[1] - 1] : null;
+      if (!id) return;
+      var b = P.el("button", "cue cue-btn", P.esc(cue.textContent));
+      b.type = "button";
+      b.setAttribute("data-clip", id);
+      b.title = "Lancer l'extrait sur la vue audience";
+      b.onclick = function () { clipCmd(id, "play"); };
+      cue.replaceWith(b);
+    });
     applyFont();
   }
 
@@ -122,6 +134,9 @@
     var v = video && video.slide === state.slide && video.status && video.status.clip ? video.status : null;
     document.querySelectorAll(".v-clip").forEach(function (r) {
       r.classList.toggle("on", !!v && r.getAttribute("data-clip") === v.clip);
+    });
+    document.querySelectorAll(".cue-btn").forEach(function (b) {
+      b.classList.toggle("on", !!v && b.getAttribute("data-clip") === v.clip && v.state !== "ended");
     });
     if (!v) { st.textContent = audienceSeen ? "Prêt" : "Vue audience non connectée"; st.className = "v-state"; $("v-time").textContent = ""; $("v-bar").style.width = "0"; $("v-note").textContent = ""; return; }
     st.textContent = (STATES[v.state] || v.state) + " · " + D.clips[v.clip].title;

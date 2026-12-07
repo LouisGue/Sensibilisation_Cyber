@@ -331,6 +331,11 @@ body.presenter { background: #070f1c; height: 100vh; display: flex; flex-directi
 .cue-btn:active { transform: translateY(.05em); }
 .cue-btn.on { background: var(--green); }
 
+.clip-error { display: none; position: absolute; inset: 0; z-index: 5; background: #000; color: #fff; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 8%; font-size: 26px; }
+.clip-error strong { color: var(--red); font-size: 1.4em; }
+.clip-error code { background: rgba(255, 255, 255, .12); padding: 0 .3em; border-radius: 4px; }
+.has-error .clip-error { display: flex; }
+
 /* ===== Page d'accueil ===== */
 body.launcher { background: linear-gradient(160deg, var(--bg2), var(--bg)); min-height: 100%; display: grid; place-items: center; padding: 40px; }
 .launch { max-width: 860px; }

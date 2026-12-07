@@ -24,7 +24,9 @@ var EQUIPE = {
  * boxes  : { from, to, x, y, w, h, label, pos: "top" | "bottom" } encadrés
  * notes  : { from, to, text } annotation affichée en haut de l'extrait
  */
-var VIDEO = "../demo/demo_assistant_IA.mp4";
+/* Deux formats de la même vidéo : le navigateur prend le premier qu'il sait lire
+   (WebM pour Firefox et Chromium sous Linux, MP4 pour Edge, Chrome et Safari). */
+var VIDEO = ["../demo/demo_assistant_IA.webm", "../demo/demo_assistant_IA.mp4"];
 
 var CLIPS = {
   confiance: {

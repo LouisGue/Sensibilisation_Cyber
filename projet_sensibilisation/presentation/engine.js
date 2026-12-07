@@ -106,7 +106,13 @@
     video.muted = true;
     video.playsInline = true;
     video.preload = "auto";
-    video.src = D.video;
+    var sources = [].concat(D.video);
+    sources.forEach(function (src) {
+      var s = document.createElement("source");
+      s.src = src;
+      s.type = /\.webm$/i.test(src) ? "video/webm" : "video/mp4";
+      video.appendChild(s);
+    });
     var boxes = el("div", "clip-boxes");
     cam.appendChild(video);
     cam.appendChild(boxes);
@@ -120,6 +126,16 @@
     frame.appendChild(hold);
     frame.appendChild(bar);
     frame.appendChild(cover);
+
+    // Si aucune source ne peut être lue, on l'affiche clairement au lieu d'un écran noir.
+    var err = el("div", "clip-error");
+    err.innerHTML = "<strong>Vidéo illisible</strong><span>Vérifiez que le dossier <code>demo</code> est bien à côté du dossier <code>presentation</code>, " +
+      "ou ouvrez la présentation dans un autre navigateur (Chrome, Edge ou Firefox récent).</span>";
+    frame.appendChild(err);
+    function showError() { frame.classList.add("has-error"); }
+    var srcEls = video.querySelectorAll("source");
+    if (srcEls.length) srcEls[srcEls.length - 1].addEventListener("error", showError);
+    video.addEventListener("error", showError);
 
     if (opts.preview) {
       frame.classList.add("is-preview");

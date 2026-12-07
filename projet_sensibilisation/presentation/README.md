@@ -57,4 +57,4 @@ Chaque extrait de la démonstration est un passage court de la vidéo, avec des 
 
 Le nom du présentateur, le commanditaire et la date sont regroupés en tête de `slides.js` (objet `EQUIPE`).
 
-Il reste un espace réservé, affiché en jaune sur la diapositive « Les demandes du client » : `[à définir avec le client]`, pour les autres thèmes de cybersécurité générale. Reportez toute modification du texte dans `PITCH.md`.
+Les textes entre crochets simples sont affichés en jaune sur les diapositives : utile pour repérer un élément à compléter si vous en ajoutez. Reportez toute modification du texte dans `PITCH.md`.

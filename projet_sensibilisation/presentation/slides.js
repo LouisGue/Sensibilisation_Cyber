@@ -288,11 +288,11 @@ var SLIDES = [
       { title: "Notre réponse", tag: "Sensibilisation", items: [
         "Un premier module concret et déjà prêt : l'assistant IA vérolé",
         "Des scénarios ancrés dans le métier : chatbot compromis, effacement de preuves, envoi de données vers un serveur distant",
-        "D'autres thèmes de cybersécurité générale à ajouter [à définir avec le client]",
+        "Des modules complémentaires de cybersécurité générale",
         "Fin de mission : fin janvier, début février 2027"
       ] }
     ],
-    notes: "La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Notre réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres thèmes de cybersécurité générale viendront s'ajouter, à définir avec vous. Fin de mission prévue fin janvier, début février."
+    notes: "La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Notre réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres modules de cybersécurité générale viendront compléter ce premier exercice. Fin de mission prévue fin janvier, début février."
   },
   {
     id: "planning", layout: "gantt", section: "Cadrage : organisation", duration: 40,

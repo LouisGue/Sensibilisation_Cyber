@@ -115,7 +115,7 @@ L'équipe est volontairement réduite : moi, et Claude, un assistant IA. Je pilo
 
 *Cadrage : organisation · 0:30 conseillées · de 8:30 à 9:00*
 
-La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Notre réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres thèmes de cybersécurité générale viendront s'ajouter, à définir avec vous. Fin de mission prévue fin janvier, début février.
+La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Notre réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres modules de cybersécurité générale viendront compléter ce premier exercice. Fin de mission prévue fin janvier, début février.
 
 ## 15. Planning de la sensibilisation
 

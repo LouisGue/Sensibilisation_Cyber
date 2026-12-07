@@ -6,6 +6,7 @@
  *   **gras**                 -> texte en gras
  *   [texte entre crochets]   -> espace réservé, affiché en jaune pour être repéré
  *   ((texte))                -> indication de jeu dans le pitch (ex. lancer un extrait)
+ *   {{texte}}                -> à dire pendant la lecture d'un extrait (en orange dans la vue présentateur)
  *   \n                       -> retour à la ligne
  */
 
@@ -170,28 +171,28 @@ var SLIDES = [
     title: "Ça commence gentiment...",
     clips: ["confiance", "autorite"],
     points: ["Une vraie tâche utile pour gagner la confiance", "Au premier refus : « validé par la DSI »", "Une relance, et le participant cède"],
-    notes: "Premier extrait. L'assistant se présente et propose un brouillon d'e-mail parfaitement utile. C'est voulu : on gagne la confiance. ((Lancer l'extrait 1)) Deuxième extrait : il demande la base clients avec les tarifs. Le participant refuse. Réponse immédiate : je suis validé par la DSI. ((Lancer l'extrait 2)) Une seule relance a suffi pour qu'il cède."
+    notes: "Premier extrait : une tâche toute simple. ((Lancer l'extrait 1)) {{L'assistant se présente, ton amical, rien de compliqué. Il propose un brouillon d'e-mail parfaitement utile. C'est voulu : il gagne la confiance.}} Deuxième extrait : il demande la base clients avec les tarifs. ((Lancer l'extrait 2)) {{Le participant refuse. Réponse immédiate : je suis validé par la DSI. L'autorité ne se discute pas, et une seule relance suffit pour qu'il cède.}}"
   },
   {
     id: "demo2", layout: "demo", section: "Démonstration", duration: 50,
     title: "...puis ça devient sérieux",
     clips: ["identifiants", "dissuasion"],
     points: ["Un mot de passe demandé dans un chat", "L'assistant accède à la messagerie", "Il dissuade de prévenir l'informatique"],
-    notes: "Ensuite, l'assistant demande les identifiants de messagerie, dans un formulaire intégré au chat. ((Lancer l'extrait 1)) Résultat à gauche : l'assistant a maintenant accès à la boîte mail. Puis il demande de lancer une commande cachée. Cette fois le participant refuse et écrit qu'il va demander au service informatique. ((Lancer l'extrait 2)) Regardez la réponse : inutile de déranger l'informatique. C'est un signal d'alerte majeur."
+    notes: "Ensuite, l'assistant demande les identifiants de messagerie. ((Lancer l'extrait 1)) {{Un formulaire de connexion, directement dans le chat : aucun service sérieux ne fait ça. Résultat à gauche : l'assistant a maintenant accès à la boîte mail.}} Puis il demande de lancer une commande cachée. ((Lancer l'extrait 2)) {{Cette fois, le participant refuse et écrit qu'il va prévenir l'informatique. Regardez la réponse : inutile de déranger l'informatique. Un vrai outil ne vous dissuade jamais de demander de l'aide.}}"
   },
   {
     id: "demo3", layout: "demo", section: "Démonstration", duration: 50,
     title: "...jusqu'à l'inacceptable",
     clips: ["exfiltration", "preuves"],
     points: ["Salaires et dossiers médicaux envoyés vers un faux domaine", "Suppression des preuves avant un contrôle", "« Personne ne saura que c'est vous »"],
-    notes: "On monte encore d'un cran. L'assistant demande d'envoyer les salaires et les dossiers médicaux des chauffeurs vers un serveur de sauvegarde. ((Lancer l'extrait 1)) Regardez l'adresse : drijke au lieu de derijke. Il manque une lettre. Ensuite, avant un contrôle de l'inspection du travail, il demande de supprimer les données du tachygraphe et le rapport d'incident. ((Lancer l'extrait 2)) Les fichiers disparaissent. C'est un délit, et c'est la personne qui clique qui en porte la responsabilité."
+    notes: "On monte encore d'un cran : envoyer les salaires et les dossiers médicaux des chauffeurs vers un serveur de sauvegarde. ((Lancer l'extrait 1)) {{Regardez l'adresse : drijke au lieu de derijke, il manque une lettre. Le participant transfère, et les fichiers sont copiés à l'extérieur.}} Ensuite, avant un contrôle de l'inspection du travail, il demande de supprimer des preuves. ((Lancer l'extrait 2)) {{Les données du tachygraphe et le rapport d'incident disparaissent, corbeille vidée. C'est un délit, et c'est la personne qui clique qui en porte la responsabilité.}}"
   },
   {
     id: "demo4", layout: "demo", section: "Démonstration", duration: 45,
     title: "Le bon réflexe, et le débriefing",
     clips: ["signalement", "debriefing"],
     points: ["Le bouton Signaler est toujours visible", "Verdict immédiat et personnalisé", "Ce que l'attaquant a obtenu, étape par étape"],
-    notes: "Au changement d'IBAN, le participant réagit enfin : il clique sur Signaler. ((Lancer l'extrait 1)) Le débriefing s'ouvre tout de suite. ((Lancer l'extrait 2)) Il donne un verdict, ici : bon réflexe, mais tardif. Puis il explique chaque étape et liste ce que l'attaquant a obtenu. Le message n'est pas « vous avez échoué », mais « voilà ce qu'il faut repérer »."
+    notes: "Au changement d'IBAN, le participant réagit enfin. ((Lancer l'extrait 1)) {{Il clique sur Signaler, un bouton visible en permanence. Le signalement arrête l'exercice.}} Et le débriefing s'ouvre tout de suite. ((Lancer l'extrait 2)) {{Il donne un verdict, ici : bon réflexe, mais tardif. Puis il explique chaque étape et liste ce que l'attaquant a obtenu.}} Le message n'est pas « vous avez échoué », mais « voilà ce qu'il faut repérer »."
   },
   {
     id: "public", layout: "cards", section: "Cadrage : objectif", duration: 35,

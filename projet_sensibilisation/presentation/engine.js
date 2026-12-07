@@ -19,6 +19,7 @@
     return esc(t)
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/\(\((.+?)\)\)/g, '<span class="cue">$1</span>')
+      .replace(/\{\{(.+?)\}\}/g, '<span class="during">$1</span>')
       .replace(/\[([^\]]+)\]/g, '<span class="ph">[$1]</span>')
       .replace(/\n/g, "<br>");
   }

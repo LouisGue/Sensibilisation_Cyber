@@ -325,8 +325,9 @@ body.presenter { background: #070f1c; height: 100vh; display: flex; flex-directi
 .dot.done { background: rgba(60, 207, 145, .2); color: var(--text); }
 .dot.on { background: var(--accent); color: #1a0d02; font-weight: 800; border-color: var(--accent); }
 
-.cue-btn { font: inherit; font-size: .85em; font-weight: 700; cursor: pointer; background: var(--accent); color: #1a0d02; border: 0; border-radius: .3em; padding: .05em .55em .05em .45em; vertical-align: baseline; box-shadow: 0 .08em 0 rgba(0, 0, 0, .35); transition: filter .15s, transform .1s; }
+.cue-btn { user-select: none; font: inherit; font-size: .85em; font-weight: 700; cursor: pointer; background: var(--accent); color: #1a0d02; border: 0; border-radius: .3em; padding: .05em .55em .05em .45em; vertical-align: baseline; box-shadow: 0 .08em 0 rgba(0, 0, 0, .35); transition: filter .15s, transform .1s; }
 .cue-btn::before { content: ""; display: inline-block; width: 0; height: 0; border-style: solid; border-width: .32em 0 .32em .55em; border-color: transparent transparent transparent currentColor; margin-right: .35em; vertical-align: .05em; }
+.p-notes .during { color: var(--accent); }
 .cue-btn:hover { filter: brightness(1.1); }
 .cue-btn:active { transform: translateY(.05em); }
 .cue-btn.on { background: var(--green); }

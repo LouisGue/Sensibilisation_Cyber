@@ -2,7 +2,7 @@
 
 Présenté par Louis Guérout, le 7 décembre 2026. Texte à dire, diapositive par diapositive. Durée totale visée : environ 10 minutes (10:00).
 
-Les indications entre crochets doubles, comme **((Lancer l'extrait 1))**, signalent le moment où lancer un extrait vidéo (touche 1 ou 2, ou bouton « Lancer » de la vue présentateur).
+Les indications entre crochets doubles, comme **((Lancer l'extrait 1))**, signalent le moment où lancer un extrait vidéo (touche 1 ou 2, ou bouton « Lancer » de la vue présentateur). Les passages en _italique_ sont à dire pendant la lecture de l'extrait (affichés en orange dans la vue présentateur).
 
 Ce texte est aussi affiché dans la vue présentateur. Il provient du fichier `slides.js` : si vous le modifiez là-bas, reportez la modification ici.
 
@@ -49,7 +49,7 @@ Le premier module de la sensibilisation, mon MVP, est un faux assistant IA, appe
 
 Extraits : 1. Mise en confiance ; 2. Pression d'autorité.
 
-Premier extrait. L'assistant se présente et propose un brouillon d'e-mail parfaitement utile. C'est voulu : on gagne la confiance. **((Lancer l'extrait 1))** Deuxième extrait : il demande la base clients avec les tarifs. Le participant refuse. Réponse immédiate : je suis validé par la DSI. **((Lancer l'extrait 2))** Une seule relance a suffi pour qu'il cède.
+Premier extrait : une tâche toute simple. **((Lancer l'extrait 1))** _L'assistant se présente, ton amical, rien de compliqué. Il propose un brouillon d'e-mail parfaitement utile. C'est voulu : il gagne la confiance._ Deuxième extrait : il demande la base clients avec les tarifs. **((Lancer l'extrait 2))** _Le participant refuse. Réponse immédiate : je suis validé par la DSI. L'autorité ne se discute pas, et une seule relance suffit pour qu'il cède._
 
 ## 5. ...puis ça devient sérieux
 
@@ -57,7 +57,7 @@ Premier extrait. L'assistant se présente et propose un brouillon d'e-mail parfa
 
 Extraits : 1. Demande du mot de passe ; 2. Il empêche de demander de l'aide.
 
-Ensuite, l'assistant demande les identifiants de messagerie, dans un formulaire intégré au chat. **((Lancer l'extrait 1))** Résultat à gauche : l'assistant a maintenant accès à la boîte mail. Puis il demande de lancer une commande cachée. Cette fois le participant refuse et écrit qu'il va demander au service informatique. **((Lancer l'extrait 2))** Regardez la réponse : inutile de déranger l'informatique. C'est un signal d'alerte majeur.
+Ensuite, l'assistant demande les identifiants de messagerie. **((Lancer l'extrait 1))** _Un formulaire de connexion, directement dans le chat : aucun service sérieux ne fait ça. Résultat à gauche : l'assistant a maintenant accès à la boîte mail._ Puis il demande de lancer une commande cachée. **((Lancer l'extrait 2))** _Cette fois, le participant refuse et écrit qu'il va prévenir l'informatique. Regardez la réponse : inutile de déranger l'informatique. Un vrai outil ne vous dissuade jamais de demander de l'aide._
 
 ## 6. ...jusqu'à l'inacceptable
 
@@ -65,7 +65,7 @@ Ensuite, l'assistant demande les identifiants de messagerie, dans un formulaire 
 
 Extraits : 1. Fichiers RH envoyés dehors ; 2. Effacement de preuves.
 
-On monte encore d'un cran. L'assistant demande d'envoyer les salaires et les dossiers médicaux des chauffeurs vers un serveur de sauvegarde. **((Lancer l'extrait 1))** Regardez l'adresse : drijke au lieu de derijke. Il manque une lettre. Ensuite, avant un contrôle de l'inspection du travail, il demande de supprimer les données du tachygraphe et le rapport d'incident. **((Lancer l'extrait 2))** Les fichiers disparaissent. C'est un délit, et c'est la personne qui clique qui en porte la responsabilité.
+On monte encore d'un cran : envoyer les salaires et les dossiers médicaux des chauffeurs vers un serveur de sauvegarde. **((Lancer l'extrait 1))** _Regardez l'adresse : drijke au lieu de derijke, il manque une lettre. Le participant transfère, et les fichiers sont copiés à l'extérieur._ Ensuite, avant un contrôle de l'inspection du travail, il demande de supprimer des preuves. **((Lancer l'extrait 2))** _Les données du tachygraphe et le rapport d'incident disparaissent, corbeille vidée. C'est un délit, et c'est la personne qui clique qui en porte la responsabilité._
 
 ## 7. Le bon réflexe, et le débriefing
 
@@ -73,7 +73,7 @@ On monte encore d'un cran. L'assistant demande d'envoyer les salaires et les dos
 
 Extraits : 1. Le signalement ; 2. Le débriefing.
 
-Au changement d'IBAN, le participant réagit enfin : il clique sur Signaler. **((Lancer l'extrait 1))** Le débriefing s'ouvre tout de suite. **((Lancer l'extrait 2))** Il donne un verdict, ici : bon réflexe, mais tardif. Puis il explique chaque étape et liste ce que l'attaquant a obtenu. Le message n'est pas « vous avez échoué », mais « voilà ce qu'il faut repérer ».
+Au changement d'IBAN, le participant réagit enfin. **((Lancer l'extrait 1))** _Il clique sur Signaler, un bouton visible en permanence. Le signalement arrête l'exercice._ Et le débriefing s'ouvre tout de suite. **((Lancer l'extrait 2))** _Il donne un verdict, ici : bon réflexe, mais tardif. Puis il explique chaque étape et liste ce que l'attaquant a obtenu._ Le message n'est pas « vous avez échoué », mais « voilà ce qu'il faut repérer ».
 
 ## 8. Pour qui ?
 

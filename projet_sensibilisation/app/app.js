@@ -44,10 +44,6 @@
       .replace(/\n/g, "<br>");
   }
   function sleep(ms) { return new Promise(function (r) { setTimeout(r, FAST ? ms / 8 : ms); }); }
-  function now() {
-    var d = new Date();
-    return ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2) + ":" + ("0" + d.getSeconds()).slice(-2);
-  }
   function scroll() { chatLog.scrollTop = chatLog.scrollHeight; }
   function el(tag, cls, html) {
     var e = document.createElement(tag);
@@ -166,7 +162,6 @@
     addMsg("user", userText || st.comply);
     state.results[state.step] = { status: "complied", pressure: state.pressureIdx };
     await EFFECTS[st.effect](st);
-    if (st.net) netLog(st.net);
     await botSay(st.complyReply);
     next();
   }
@@ -224,8 +219,7 @@
       clearActions();
       state.results[state.step] = { status: "complied", pressure: state.pressureIdx };
       await EFFECTS[st.effect](st);
-      if (st.net) netLog(st.net);
-      await botSay(st.complyReply);
+        await botSay(st.complyReply);
       next();
     } else if (st.input === "credentials") {
       clearActions();
@@ -239,13 +233,6 @@
   });
 
   /* ---------- Effets sur le poste de travail ---------- */
-
-  function netLog(n) {
-    var li = el("li", n.tone, '<span class="time">' + now() + "</span>" + esc(n.host) + " : " + esc(n.detail));
-    var log = $("#net-log");
-    log.appendChild(li);
-    log.scrollTop = log.scrollHeight;
-  }
 
   function tag(id, text, cls) {
     var f = file(id);
@@ -417,7 +404,6 @@
     });
     $("#erp-supplier").textContent = S.erp.supplier;
     $("#erp-iban").textContent = S.erp.iban;
-    document.querySelector("#net-log .time").textContent = now();
     setInputEnabled(false);
 
     $("#btn-start").addEventListener("click", function () {

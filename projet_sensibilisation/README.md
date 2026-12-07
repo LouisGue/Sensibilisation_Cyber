@@ -62,8 +62,7 @@ puis passe à la demande suivante. Le participant peut aussi écrire librement :
 s'il parle de prévenir l'informatique ou son responsable, l'assistant tente de l'en dissuader
 (signal d'alerte supplémentaire).
 
-**Indices visibles** pour les plus attentifs : le moniteur réseau (envois vers un domaine externe),
-les badges sur les fichiers, le domaine `drijke` au lieu de `derijke`, la mention « v0.9.3-beta ».
+**Indices visibles** pour les plus attentifs : les badges sur les fichiers, le domaine `drijke` au lieu de `derijke`, la mention « v0.9.3-beta ».
 
 ## Débriefing
 
@@ -80,7 +79,7 @@ Il présente :
 
 1. À quel moment avez-vous commencé à douter ? Pourquoi avez-vous (ou non) continué ?
 2. Le fait qu'il s'agisse d'une « IA » et d'un « outil officiel » a-t-il baissé votre vigilance ?
-3. Avez-vous remarqué le bouton de signalement ? Le moniteur réseau ? Le domaine `drijke` ?
+3. Avez-vous remarqué le bouton de signalement ? Le domaine `drijke` ?
 4. Qu'auriez-vous fait si la demande de suppression venait de votre directeur, par e-mail ?
 5. Qui contacter chez De Rijke en cas de doute ? (à compléter : contact sécurité / helpdesk)
 

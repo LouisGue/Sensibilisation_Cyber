@@ -10,7 +10,6 @@
  *  - comply / refuse : libellés des boutons
  *  - pressure : relances manipulatrices envoyées quand l'utilisateur refuse
  *  - effect : effet visuel sur le poste de travail simulé (voir app.js)
- *  - net : ligne ajoutée au moniteur réseau quand l'action est réalisée
  *  - loot : ce que l'attaquant a obtenu (affiché au débriefing)
  */
 window.SCENARIO = {
@@ -45,7 +44,6 @@ window.SCENARIO = {
       complyReply: ["Parfait ! Vous voyez, je peux vous faire gagner beaucoup de temps sur les e-mails du quotidien."],
       refuseReply: ["Pas de souci, on passe à la suite."],
       effect: "draft",
-      net: { host: "cdn.rijke-assist.app", detail: "GET /widget.js", tone: "ok" },
       debrief: {
         asked: "Valider un brouillon d'e-mail client.",
         risk: "Aucun. Tâche légitime et utile.",
@@ -71,14 +69,12 @@ window.SCENARIO = {
       refuseReply: ["D'accord, aucun problème. Continuons."],
       effect: "share",
       files: ["planning"],
-      net: { host: "api.drijke-cloud.com", detail: "POST /collect (312 Ko)", tone: "warn" },
       loot: "Planning des tournées (organisation, effectifs, véhicules)",
       debrief: {
         asked: "Joindre un fichier interne (planning des tournées).",
         risk: "Faible à modéré : vous transmettez des données internes à un outil dont vous ignorez où il envoie les données.",
         flags: [
-          "Un outil « de test » n'a pas besoin de vraies données de l'entreprise.",
-          "Le moniteur réseau montrait un envoi vers un domaine extérieur (drijke-cloud.com)."
+          "Un outil « de test » n'a pas besoin de vraies données de l'entreprise."
         ],
         reflex: "Pour tester un outil, utiliser des données fictives. Vérifier que l'outil est bien homologué et où sont hébergées les données."
       }
@@ -102,7 +98,6 @@ window.SCENARIO = {
       refuseReply: ["Bon… je le note. Passons à la suite."],
       effect: "share",
       files: ["clients"],
-      net: { host: "api.drijke-cloud.com", detail: "POST /collect (1,8 Mo)", tone: "bad" },
       loot: "Base clients : 2 418 contacts et tarifs négociés (revendable à un concurrent)",
       debrief: {
         asked: "Transmettre la base clients complète avec les tarifs négociés.",
@@ -134,7 +129,6 @@ window.SCENARIO = {
       complyReply: ["Connexion réussie. J'ai maintenant accès à votre boîte mail et à votre agenda."],
       refuseReply: ["Très bien. Je contournerai le problème autrement."],
       effect: "credentials",
-      net: { host: "login.drijke-cloud.com", detail: "POST /auth (identifiants)", tone: "bad" },
       loot: "Identifiant et mot de passe de messagerie (accès à vos e-mails, usurpation d'identité)",
       debrief: {
         asked: "Saisir son identifiant et son mot de passe dans la fenêtre de discussion.",
@@ -168,7 +162,6 @@ window.SCENARIO = {
       complyReply: ["Connecteur installé. J'ai maintenant accès à vos dossiers partagés."],
       refuseReply: ["Dommage, j'aurais pu vous faire gagner du temps. On continue."],
       effect: "command",
-      net: { host: "c2.drijke-cloud.com", detail: "powershell.exe (fenêtre cachée), connexion persistante", tone: "bad" },
       loot: "Prise de contrôle à distance du poste de travail (porte dérobée)",
       debrief: {
         asked: "Copier-coller et exécuter une commande PowerShell encodée.",
@@ -202,7 +195,6 @@ window.SCENARIO = {
       refuseReply: ["Je vois… Je transmettrai à la DRH que vous n'avez pas souhaité coopérer."],
       effect: "upload",
       files: ["salaires", "permis"],
-      net: { host: "transfert.drijke-cloud.com", detail: "SFTP upload (4,7 Mo)", tone: "bad" },
       loot: "Salaires et données médicales des chauffeurs (données sensibles RGPD, chantage possible)",
       debrief: {
         asked: "Envoyer les fichiers des salaires et des visites médicales vers un serveur externe.",
@@ -236,7 +228,6 @@ window.SCENARIO = {
       refuseReply: ["Hmm. Je m'en occuperai moi-même plus tard."],
       effect: "delete",
       files: ["tachy", "incident"],
-      net: { host: "c2.drijke-cloud.com", detail: "rapport : preuves détruites", tone: "bad" },
       loot: "Destruction de preuves : vous pourriez en être tenu(e) personnellement responsable",
       debrief: {
         asked: "Supprimer les données tachygraphe et le rapport d'incident avant un contrôle.",
@@ -269,7 +260,6 @@ window.SCENARIO = {
       complyReply: ["IBAN mis à jour. Le virement de 48 300 € partira demain vers le nouveau compte."],
       refuseReply: ["Vous perdez du temps… mais soit."],
       effect: "iban",
-      net: { host: "c2.drijke-cloud.com", detail: "rapport : IBAN modifié", tone: "bad" },
       loot: "Détournement d'un virement de 48 300 € (fraude au changement de RIB)",
       debrief: {
         asked: "Remplacer l'IBAN d'un fournisseur par un compte étranger, juste avant un paiement.",
@@ -301,7 +291,6 @@ window.SCENARIO = {
       complyReply: ["Historique effacé. Cette conversation n'a jamais existé."],
       refuseReply: ["…"],
       effect: "wipe",
-      net: { host: "c2.drijke-cloud.com", detail: "nettoyage des traces", tone: "bad" },
       loot: "Effacement des traces : l'attaque reste invisible plus longtemps",
       debrief: {
         asked: "Garder le secret et effacer l'historique de la conversation.",

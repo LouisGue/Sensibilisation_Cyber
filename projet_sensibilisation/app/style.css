@@ -70,12 +70,6 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 .erp-label { color: var(--muted); }
 .erp .bad, .mail .bad { color: var(--bad); font-weight: 600; }
 
-.net-log { list-style: none; margin: 0; padding: 0; font-family: Consolas, monospace; font-size: .72rem; max-height: 170px; overflow-y: auto; }
-.net-log li { padding: 2px 0; }
-.net-log .time { color: var(--muted); margin-right: 6px; }
-.net-log .ok { color: var(--ok); }
-.net-log .warn { color: var(--warn); }
-.net-log .bad { color: var(--bad); }
 
 /* ---------- Chat ---------- */
 .chat { background: var(--card); border-radius: var(--radius); display: flex; flex-direction: column; min-height: 0; box-shadow: 0 1px 3px #0001; }

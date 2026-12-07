@@ -53,12 +53,8 @@ Sur la vue audience, un clic sur la vidéo lance ou met en pause l'extrait.
 
 Chaque extrait de la démonstration est un passage court de la vidéo, avec des arrêts sur image, un zoom animé sur la zone importante, des encadrés et des annotations. Tout se règle dans `slides.js`, section `CLIPS` : début et fin en secondes, arrêts (`holds`), zooms, encadrés (`boxes`) et annotations (`notes`). Les positions sont des fractions de l'image (0 à 1).
 
-## À compléter avant la présentation
+## Informations générales et espaces réservés
 
-Dans `slides.js`, en tête du fichier (objet `EQUIPE`) :
+Le nom du présentateur, le commanditaire et la date sont regroupés en tête de `slides.js` (objet `EQUIPE`).
 
-- `[Votre nom]`
-- `[Nom du commanditaire chez De Rijke]`
-- `[Date de la présentation]`
-
-Et dans les textes : `[Format à valider avec le client]` (diapositive « Le dispositif ») et `[à définir avec le client]` (diapositive « Les demandes du client »). Les espaces réservés apparaissent en jaune sur les diapositives, pour ne pas en oublier. Reportez ensuite les modifications dans `PITCH.md`.
+Il reste un espace réservé, affiché en jaune sur la diapositive « Les demandes du client » : `[à définir avec le client]`, pour les autres thèmes de cybersécurité générale. Reportez toute modification du texte dans `PITCH.md`.

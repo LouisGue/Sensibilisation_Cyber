@@ -1,8 +1,8 @@
 # Pitch oral : « Quand l'assistant IA devient complice »
 
-Texte à dire, diapositive par diapositive. Durée totale visée : environ 10 minutes (10:00).
+Présenté par Louis Guérout, le 7 décembre 2026. Texte à dire, diapositive par diapositive. Durée totale visée : environ 10 minutes (10:00).
 
-Les indications entre crochets doubles, comme **((Lancer l'extrait 1))**, signalent le moment où lancer un extrait vidéo (touche 1 ou 2, ou bouton « Lancer » de la vue présentateur). Les éléments entre crochets simples, comme [Votre nom], sont à compléter.
+Les indications entre crochets doubles, comme **((Lancer l'extrait 1))**, signalent le moment où lancer un extrait vidéo (touche 1 ou 2, ou bouton « Lancer » de la vue présentateur).
 
 Ce texte est aussi affiché dans la vue présentateur. Il provient du fichier `slides.js` : si vous le modifiez là-bas, reportez la modification ici.
 
@@ -85,7 +85,7 @@ Pour qui ? Pour tous les collaborateurs, sans aucun prérequis technique. Chaque
 
 *Cadrage : objectif · 0:30 conseillées · de 5:25 à 5:55*
 
-Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que nous fournissons. Nous proposons un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants. Ce format reste à valider avec le client.
+Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que nous fournissons. Le format retenu : un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants.
 
 ## 10. Pourquoi ça va les motiver
 

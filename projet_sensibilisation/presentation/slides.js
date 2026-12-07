@@ -9,11 +9,11 @@
  *   \n                       -> retour à la ligne
  */
 
-/* ===== 1. Espaces réservés à compléter ===== */
+/* ===== 1. Équipe et informations générales ===== */
 var EQUIPE = {
-  nom: "[Votre nom]",
-  client: "[Nom du commanditaire chez De Rijke]",
-  date: "[Date de la présentation]"
+  nom: "Louis Guérout",
+  client: "De Rijke",
+  date: "7 décembre 2026"
 };
 
 /* ===== 2. Vidéo de démonstration et extraits ===== */
@@ -212,8 +212,8 @@ var SLIDES = [
       { time: "5 min", title: "Le verdict", text: "Débriefing individuel affiché à l'écran." },
       { time: "15 min", title: "Le débriefing collectif", text: "L'animateur fait réagir le groupe avec le guide fourni." }
     ],
-    footer: "Format proposé : atelier de 8 à 12 personnes, ou en autonomie à l'arrivée d'un nouveau collaborateur. [Format à valider avec le client]",
-    notes: "Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que nous fournissons. Nous proposons un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants. Ce format reste à valider avec le client."
+    footer: "Format retenu : atelier de 8 à 12 personnes, ou en autonomie à l'arrivée d'un nouveau collaborateur.",
+    notes: "Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que nous fournissons. Le format retenu : un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants."
   },
   {
     id: "motivation", layout: "cards", section: "Cadrage : objectif", duration: 40,

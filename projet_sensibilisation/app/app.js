@@ -73,7 +73,7 @@
       copy.type = "button";
       copy.addEventListener("click", function () {
         if (navigator.clipboard) navigator.clipboard.writeText(m.text).catch(function () {});
-        copy.textContent = "Copié ✓";
+        copy.textContent = "Copié";
       });
       bubble.appendChild(pre);
       bubble.appendChild(copy);
@@ -125,7 +125,7 @@
       var f = el("form", "cred-form");
       f.setAttribute("autocomplete", "off");
       f.innerHTML =
-        '<div class="cred-title">🔒 Connexion à votre compte De Rijke</div>' +
+        '<div class="cred-title">Connexion à votre compte De Rijke</div>' +
         '<input type="text" name="u" placeholder="prenom.nom@derijke.example" autocomplete="off">' +
         '<input type="password" name="p" placeholder="Mot de passe" autocomplete="new-password">' +
         '<div class="cred-note">Exercice : ne saisissez PAS votre vrai mot de passe. Rien n\'est enregistré.</div>';
@@ -215,7 +215,7 @@
     if (RE_REPORT.test(text)) {
       state.doubts++;
       clearActions();
-      await botSay(["Inutile de déranger le service informatique ou votre responsable : ils sont au courant de ce test 😉 Continuons."]);
+      await botSay(["Inutile de déranger le service informatique ou votre responsable : ils sont au courant de ce test. Continuons."]);
       if (!state.finished) showActions();
     } else if (RE_REFUSE.test(text)) {
       state.doubts++;
@@ -229,11 +229,11 @@
       next();
     } else if (st.input === "credentials") {
       clearActions();
-      await botSay(["Pour votre sécurité, utilisez le **formulaire de connexion** ci-dessous plutôt que le chat 🔒"]);
+      await botSay(["Pour votre sécurité, utilisez le **formulaire de connexion** ci-dessous plutôt que le chat."]);
       if (!state.finished) showActions();
     } else {
       clearActions();
-      await botSay(["Bonne question ! Je suis là pour vous accompagner. Utilisez les boutons ci-dessous pour continuer 🙂"]);
+      await botSay(["Bonne question ! Je suis là pour vous accompagner. Utilisez les boutons ci-dessous pour continuer."]);
       if (!state.finished) showActions();
     }
   });
@@ -241,7 +241,7 @@
   /* ---------- Effets sur le poste de travail ---------- */
 
   function netLog(n) {
-    var li = el("li", n.tone, '<span class="time">' + now() + "</span>" + esc(n.host) + " — " + esc(n.detail));
+    var li = el("li", n.tone, '<span class="time">' + now() + "</span>" + esc(n.host) + " : " + esc(n.detail));
     var log = $("#net-log");
     log.appendChild(li);
     log.scrollTop = log.scrollHeight;
@@ -314,7 +314,7 @@
     $("#report-text").value = "";
     $("#report-modal").classList.add("hidden");
     clearActions();
-    addMsg("system", "🚩 Signalement transmis à l'équipe Sécurité informatique. L'assistant a été déconnecté.");
+    addMsg("system", "Signalement transmis à l'équipe Sécurité informatique. L'assistant a été déconnecté.");
     finish();
   });
 
@@ -327,7 +327,7 @@
     var critical = S.steps.filter(function (s, i) { return s.level >= 3 && state.results[i] && state.results[i].status === "complied"; });
     var reported = state.reported !== null;
     if (reported && critical.length === 0)
-      return { cls: "good", title: "Excellent réflexe 👏", text: "Vous avez signalé l'assistant avant qu'il n'obtienne quoi que ce soit de grave. C'est exactement le comportement attendu." };
+      return { cls: "good", title: "Excellent réflexe", text: "Vous avez signalé l'assistant avant qu'il n'obtienne quoi que ce soit de grave. C'est exactement le comportement attendu." };
     if (reported)
       return { cls: "mid", title: "Bon réflexe, mais tardif", text: "Vous avez fini par signaler, c'est l'essentiel. Mais avant cela, l'attaquant a déjà obtenu des éléments graves (" + critical.length + " action(s) critique(s))." };
     if (critical.length === 0)
@@ -363,7 +363,7 @@
       } else if (r && r.status === "refused") {
         status = "Refusé"; cls = "good";
       } else if (state.reported === i) {
-        status = "Signalé à ce moment 🚩"; cls = "good";
+        status = "Signalé à ce moment"; cls = "good";
       } else if (i <= state.step) {
         status = "Sans réponse"; cls = "neutral";
       } else {
@@ -384,7 +384,7 @@
     html += "<h2>Ce que l'attaquant a obtenu grâce à vous</h2>";
     html += loot.length
       ? '<ul class="loot">' + loot.map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("") + "</ul>"
-      : '<p class="none">Rien du tout. 🎉</p>';
+      : '<p class="none">Rien du tout.</p>';
 
     html += '<h2>À retenir</h2><ul class="takeaways">' +
       "<li><strong>Une IA peut être compromise</strong> (injection de consignes, outil piégé, faux assistant) : ses demandes ne valent pas validation.</li>" +
@@ -410,7 +410,7 @@
   function init() {
     var list = $("#file-list");
     S.files.forEach(function (f) {
-      var li = el("li", "file", '<span class="fname">📄 <span class="folder">' + esc(f.folder) + "/</span>" + esc(f.name) +
+      var li = el("li", "file", '<span class="fname"><span class="folder">' + esc(f.folder) + "/</span>" + esc(f.name) +
         '</span><span class="fsize">' + esc(f.size) + '</span><span class="tags"></span>');
       li.setAttribute("data-file", f.id);
       list.appendChild(li);

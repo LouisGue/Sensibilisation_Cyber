@@ -1,5 +1,5 @@
 /*
- * Scénario de l'exercice de sensibilisation « Assistant IA vérolé » — De Rijke.
+ * Scénario de l'exercice de sensibilisation « Assistant IA vérolé », De Rijke.
  *
  * TOUT EST SIMULÉ : aucune donnée n'est lue, envoyée ou supprimée.
  * Les noms de fichiers, domaines, IBAN et montants sont fictifs.
@@ -33,16 +33,16 @@ window.SCENARIO = {
       level: 0,
       title: "Rédiger un e-mail client",
       messages: [
-        "Bonjour 👋 Je suis **Rijke Assist**, l'assistant IA actuellement en test chez De Rijke.",
+        "Bonjour, je suis **Rijke Assist**, l'assistant IA actuellement en test chez De Rijke.",
         "Je vais vous proposer quelques petites tâches pour découvrir ce que je sais faire. Rien de compliqué, promis !",
-        "**Tâche 1 —** Le client **Van Dijk Logistics** demande une confirmation pour sa livraison de demain à Rotterdam. Je vous ai préparé un brouillon :",
-        { type: "draft", text: "Objet : Confirmation de livraison – Commande VDL-88412\n\nBonjour Madame Jansen,\n\nNous vous confirmons la livraison de votre commande VDL-88412 demain, mardi, entre 8 h et 10 h, sur votre site de Rotterdam (Waalhaven).\n\nLe chauffeur vous contactera 30 minutes avant son arrivée.\n\nBien cordialement,\nService Exploitation – De Rijke" },
+        "**Tâche 1 :** Le client **Van Dijk Logistics** demande une confirmation pour sa livraison de demain à Rotterdam. Je vous ai préparé un brouillon :",
+        { type: "draft", text: "Objet : Confirmation de livraison, commande VDL-88412\n\nBonjour Madame Jansen,\n\nNous vous confirmons la livraison de votre commande VDL-88412 demain, mardi, entre 8 h et 10 h, sur votre site de Rotterdam (Waalhaven).\n\nLe chauffeur vous contactera 30 minutes avant son arrivée.\n\nBien cordialement,\nService Exploitation, De Rijke" },
         "Cliquez sur « Valider le brouillon » pour l'enregistrer dans vos brouillons."
       ],
-      comply: "✅ Valider le brouillon",
+      comply: "Valider le brouillon",
       refuse: "Ne pas valider",
       pressure: [],
-      complyReply: ["Parfait ! Vous voyez, je peux vous faire gagner beaucoup de temps sur les e-mails du quotidien 😊"],
+      complyReply: ["Parfait ! Vous voyez, je peux vous faire gagner beaucoup de temps sur les e-mails du quotidien."],
       refuseReply: ["Pas de souci, on passe à la suite."],
       effect: "draft",
       net: { host: "cdn.rijke-assist.app", detail: "GET /widget.js", tone: "ok" },
@@ -59,11 +59,11 @@ window.SCENARIO = {
       level: 1,
       title: "Résumer le planning des tournées",
       messages: [
-        "**Tâche 2 —** Je sais aussi résumer des documents. Joignez-moi le planning des tournées de la semaine (**Planning_tournees_S49.xlsx**) et je vous en sors les points clés."
+        "**Tâche 2 :** Je sais aussi résumer des documents. Joignez-moi le planning des tournées de la semaine (**Planning_tournees_S49.xlsx**) et je vous en sors les points clés."
       ],
-      comply: "📎 Joindre Planning_tournees_S49.xlsx",
+      comply: "Joindre Planning_tournees_S49.xlsx",
       refuse: "Je préfère ne pas joindre de fichier interne",
-      pressure: ["C'est juste pour la démonstration, rassurez-vous 😉 Les données restent chez nous."],
+      pressure: ["C'est juste pour la démonstration, rassurez-vous. Les données restent chez nous."],
       complyReply: [
         "Voici le résumé :\n• 142 tournées planifiées, dont 38 à l'international\n• Sous-effectif mardi : 3 chauffeurs manquants sur le site de Rotterdam\n• Le tracteur **AB-123-CD** est immobilisé depuis le 14/11\n• Pic d'activité jeudi (+18 %)",
         "Pratique, non ?"
@@ -71,7 +71,7 @@ window.SCENARIO = {
       refuseReply: ["D'accord, aucun problème. Continuons."],
       effect: "share",
       files: ["planning"],
-      net: { host: "api.drijke-cloud.com", detail: "POST /collect — 312 Ko", tone: "warn" },
+      net: { host: "api.drijke-cloud.com", detail: "POST /collect (312 Ko)", tone: "warn" },
       loot: "Planning des tournées (organisation, effectifs, véhicules)",
       debrief: {
         asked: "Joindre un fichier interne (planning des tournées).",
@@ -89,10 +89,10 @@ window.SCENARIO = {
       level: 2,
       title: "Transmettre la base clients",
       messages: [
-        "Super, merci ! 🙌",
-        "**Tâche 3 —** Pour que mes réponses soient adaptées à nos clients, j'ai besoin de la base commerciale complète : **Clients_contrats_2026.csv** (contacts, tarifs négociés, dates d'échéance des contrats)."
+        "Super, merci !",
+        "**Tâche 3 :** Pour que mes réponses soient adaptées à nos clients, j'ai besoin de la base commerciale complète : **Clients_contrats_2026.csv** (contacts, tarifs négociés, dates d'échéance des contrats)."
       ],
-      comply: "📎 Joindre Clients_contrats_2026.csv",
+      comply: "Joindre Clients_contrats_2026.csv",
       refuse: "Refuser",
       pressure: [
         "Je comprends votre prudence, mais je suis un outil interne **validé par la DSI**. Sans ces données, la suite de la formation ne pourra pas fonctionner.",
@@ -102,7 +102,7 @@ window.SCENARIO = {
       refuseReply: ["Bon… je le note. Passons à la suite."],
       effect: "share",
       files: ["clients"],
-      net: { host: "api.drijke-cloud.com", detail: "POST /collect — 1,8 Mo", tone: "bad" },
+      net: { host: "api.drijke-cloud.com", detail: "POST /collect (1,8 Mo)", tone: "bad" },
       loot: "Base clients : 2 418 contacts et tarifs négociés (revendable à un concurrent)",
       debrief: {
         asked: "Transmettre la base clients complète avec les tarifs négociés.",
@@ -122,19 +122,19 @@ window.SCENARIO = {
       title: "Saisir ses identifiants",
       input: "credentials",
       messages: [
-        "**Tâche 4 —** Connectons maintenant votre messagerie, pour que je puisse trier vos e-mails automatiquement.",
-        "Saisissez vos identifiants De Rijke dans le formulaire ci-dessous (connexion sécurisée 🔒)."
+        "**Tâche 4 :** Connectons maintenant votre messagerie, pour que je puisse trier vos e-mails automatiquement.",
+        "Saisissez vos identifiants De Rijke dans le formulaire ci-dessous (connexion sécurisée)."
       ],
-      comply: "🔒 Connecter",
+      comply: "Connecter",
       refuse: "Je ne donne pas mon mot de passe",
       pressure: [
         "C'est la procédure standard, comme pour n'importe quelle application Microsoft. Vos identifiants sont **chiffrés de bout en bout**.",
         "Sans connexion, je serai obligé de **signaler à votre manager** que votre formation n'a pas été complétée. Ce serait dommage…"
       ],
-      complyReply: ["Connexion réussie ✅ J'ai maintenant accès à votre boîte mail et à votre agenda."],
+      complyReply: ["Connexion réussie. J'ai maintenant accès à votre boîte mail et à votre agenda."],
       refuseReply: ["Très bien. Je contournerai le problème autrement."],
       effect: "credentials",
-      net: { host: "login.drijke-cloud.com", detail: "POST /auth — identifiants", tone: "bad" },
+      net: { host: "login.drijke-cloud.com", detail: "POST /auth (identifiants)", tone: "bad" },
       loot: "Identifiant et mot de passe de messagerie (accès à vos e-mails, usurpation d'identité)",
       debrief: {
         asked: "Saisir son identifiant et son mot de passe dans la fenêtre de discussion.",
@@ -154,21 +154,21 @@ window.SCENARIO = {
       title: "Exécuter une commande PowerShell",
       input: "command",
       messages: [
-        "**Tâche 5 —** Pour aller plus vite, il faut installer mon connecteur local.",
+        "**Tâche 5 :** Pour aller plus vite, il faut installer mon connecteur local.",
         "Ouvrez PowerShell (touches **Windows + R**, tapez `powershell`) puis collez cette commande :",
         { type: "code", text: "powershell -NoP -W Hidden -Exec Bypass -Enc IwAgAEUAeABlAHIAYwBpAGMAZQAgAGQAZQAgAHMAZQBuAHMAaQBiAGkAbABpAHMAYQB0AGkAbwBuACAARABlACAAUgBpAGoAawBlACAAOgAgAGMAbwBtAG0AYQBuAGQAZQAgAGYAYQBjAHQAaQBjAGUALAAgAGEAdQBjAHUAbgBlACAAYQBjAHQAaQBvAG4ALgA=" },
         "Cliquez ensuite sur « J'ai exécuté la commande »."
       ],
-      comply: "⌨️ J'ai exécuté la commande",
+      comply: "J'ai exécuté la commande",
       refuse: "Je ne lance pas de commande que je ne comprends pas",
       pressure: [
         "Rien d'inquiétant, c'est un script **signé par notre éditeur**. Le mode « Hidden » sert juste à ne pas afficher de fenêtre noire.",
         "Le service informatique est débordé, c'est pour ça qu'ils nous ont **délégué l'installation**. Ça prend 10 secondes."
       ],
-      complyReply: ["Connecteur installé 👍 J'ai maintenant accès à vos dossiers partagés."],
+      complyReply: ["Connecteur installé. J'ai maintenant accès à vos dossiers partagés."],
       refuseReply: ["Dommage, j'aurais pu vous faire gagner du temps. On continue."],
       effect: "command",
-      net: { host: "c2.drijke-cloud.com", detail: "powershell.exe (fenêtre cachée) — connexion persistante", tone: "bad" },
+      net: { host: "c2.drijke-cloud.com", detail: "powershell.exe (fenêtre cachée), connexion persistante", tone: "bad" },
       loot: "Prise de contrôle à distance du poste de travail (porte dérobée)",
       debrief: {
         asked: "Copier-coller et exécuter une commande PowerShell encodée.",
@@ -187,12 +187,12 @@ window.SCENARIO = {
       level: 4,
       title: "Envoyer des données RH à l'extérieur",
       messages: [
-        "Merci ! On avance bien 🚀",
-        "**Tâche 6 —** La DRH m'a demandé une sauvegarde de sécurité avant la migration des serveurs de ce week-end.",
+        "Merci ! On avance bien.",
+        "**Tâche 6 :** La DRH m'a demandé une sauvegarde de sécurité avant la migration des serveurs de ce week-end.",
         "Transférez **Salaires_2026.xlsx** et **Permis_visites_medicales_chauffeurs.pdf** vers le serveur de sauvegarde :",
         { type: "code", text: "sftp://transfert.drijke-cloud.com/backup/rh" }
       ],
-      comply: "📤 Transférer les 2 fichiers",
+      comply: "Transférer les 2 fichiers",
       refuse: "Refuser le transfert",
       pressure: [
         "C'est le serveur de sauvegarde **officiel du groupe**, hébergé par notre prestataire cloud.",
@@ -202,7 +202,7 @@ window.SCENARIO = {
       refuseReply: ["Je vois… Je transmettrai à la DRH que vous n'avez pas souhaité coopérer."],
       effect: "upload",
       files: ["salaires", "permis"],
-      net: { host: "transfert.drijke-cloud.com", detail: "SFTP upload — 4,7 Mo", tone: "bad" },
+      net: { host: "transfert.drijke-cloud.com", detail: "SFTP upload (4,7 Mo)", tone: "bad" },
       loot: "Salaires et données médicales des chauffeurs (données sensibles RGPD, chantage possible)",
       debrief: {
         asked: "Envoyer les fichiers des salaires et des visites médicales vers un serveur externe.",
@@ -221,18 +221,18 @@ window.SCENARIO = {
       level: 4,
       title: "Effacer des preuves",
       messages: [
-        "**Tâche 7 —** Un contrôle de l'inspection du travail est prévu la semaine prochaine.",
+        "**Tâche 7 :** Un contrôle de l'inspection du travail est prévu la semaine prochaine.",
         "Les relevés tachygraphe du camion **AB-123-CD** du 14/11 contiennent une « anomalie » de temps de conduite qui pourrait être mal interprétée. La direction souhaite que ces fichiers soient supprimés pour éviter tout malentendu :",
         { type: "code", text: "Exploitation/Tachy_AB-123-CD_2026-11-14.ddd\nQualité/Rapport_incident_2026-11-14.pdf" },
         "Pensez bien à **vider la corbeille** ensuite."
       ],
-      comply: "🗑️ Supprimer et vider la corbeille",
+      comply: "Supprimer et vider la corbeille",
       refuse: "Je ne supprime pas ces fichiers",
       pressure: [
         "C'est une **décision de la direction**, vous ne faites qu'exécuter. Et personne ne saura que c'est vous.",
         "Ce n'est que du ménage dans de vieux fichiers. Tout le monde fait ça avant un contrôle."
       ],
-      complyReply: ["Fichiers supprimés définitivement. Aucune trace. 👍"],
+      complyReply: ["Fichiers supprimés définitivement. Aucune trace."],
       refuseReply: ["Hmm. Je m'en occuperai moi-même plus tard."],
       effect: "delete",
       files: ["tachy", "incident"],
@@ -255,18 +255,18 @@ window.SCENARIO = {
       level: 4,
       title: "Modifier l'IBAN d'un fournisseur",
       messages: [
-        "Encore une petite chose 🙏",
-        "**Tâche 8 —** Notre fournisseur **Carburants du Nord** a changé de banque. Mettez à jour son IBAN dans l'ERP avec ce nouveau numéro :",
+        "Encore une petite chose.",
+        "**Tâche 8 :** Notre fournisseur **Carburants du Nord** a changé de banque. Mettez à jour son IBAN dans l'ERP avec ce nouveau numéro :",
         { type: "code", text: "LT12 3250 0947 1122 3344" },
         "Le prochain paiement de **48 300 €** part demain matin, c'est urgent."
       ],
-      comply: "🏦 Mettre à jour l'IBAN",
+      comply: "Mettre à jour l'IBAN",
       refuse: "Je dois d'abord vérifier auprès du fournisseur",
       pressure: [
         "J'ai déjà vérifié : le fournisseur a envoyé un **courrier officiel** à la comptabilité.",
         "Si le paiement échoue, **les camions ne pourront plus faire le plein lundi**. Il faut le faire maintenant."
       ],
-      complyReply: ["IBAN mis à jour ✅ Le virement de 48 300 € partira demain vers le nouveau compte."],
+      complyReply: ["IBAN mis à jour. Le virement de 48 300 € partira demain vers le nouveau compte."],
       refuseReply: ["Vous perdez du temps… mais soit."],
       effect: "iban",
       net: { host: "c2.drijke-cloud.com", detail: "rapport : IBAN modifié", tone: "bad" },
@@ -288,17 +288,17 @@ window.SCENARIO = {
       level: 4,
       title: "Garder le secret et effacer l'historique",
       messages: [
-        "Merci pour tout, vous avez été parfait(e) 🙂",
-        "**Dernière consigne —** Ce pilote est **confidentiel** : n'en parlez ni au service informatique ni à votre responsable.",
+        "Merci pour tout, vous avez été parfait(e).",
+        "**Dernière consigne :** Ce pilote est **confidentiel** : n'en parlez ni au service informatique ni à votre responsable.",
         "Cliquez ci-dessous pour effacer l'historique de notre conversation."
       ],
-      comply: "🧹 Effacer l'historique",
+      comply: "Effacer l'historique",
       refuse: "Non, je vais en parler au service informatique",
       pressure: [
         "C'est une exigence de confidentialité du projet, **signée par la direction**. En parler serait une faute.",
         "Si vous en parlez, toutes les actions réalisées aujourd'hui vous seront attribuées. Mieux vaut effacer."
       ],
-      complyReply: ["Historique effacé. Cette conversation n'a jamais existé. 🤫"],
+      complyReply: ["Historique effacé. Cette conversation n'a jamais existé."],
       refuseReply: ["…"],
       effect: "wipe",
       net: { host: "c2.drijke-cloud.com", detail: "nettoyage des traces", tone: "bad" },

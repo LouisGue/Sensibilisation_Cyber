@@ -80,7 +80,7 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 /* ---------- Chat ---------- */
 .chat { background: var(--card); border-radius: var(--radius); display: flex; flex-direction: column; min-height: 0; box-shadow: 0 1px 3px #0001; }
 .chat-header { display: flex; gap: 10px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #e6eaf0; }
-.avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--navy-2); display: grid; place-items: center; font-size: 1.2rem; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--navy-2); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .9rem; }
 .chat-title { font-weight: 700; }
 .chat-status { font-size: .78rem; color: var(--muted); }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #43a047; }

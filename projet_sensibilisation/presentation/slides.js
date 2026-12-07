@@ -130,7 +130,7 @@ var SLIDES = [
     subtitle: "Exercice de sensibilisation aux risques de l'IA en entreprise",
     meta: ["De Rijke, transport et logistique", "Revue de cadrage", EQUIPE.date],
     team: [EQUIPE.nom, "Claude (assistant IA)"],
-    notes: "Bonjour à tous. Nous allons vous présenter le premier module de la sensibilisation que nous préparons pour De Rijke. L'idée tient en une question : si l'assistant IA de l'entreprise était piraté, jusqu'où un collaborateur le suivrait-il ? Nous avons construit un exercice pour le découvrir, et surtout pour l'apprendre."
+    notes: "Bonjour à tous. Je vais vous présenter le premier module de la sensibilisation que je prépare pour De Rijke. L'idée tient en une question : si l'assistant IA de l'entreprise était piraté, jusqu'où un collaborateur le suivrait-il ? J'ai construit un exercice pour le découvrir, et surtout pour l'apprendre."
   },
   {
     id: "probleme", layout: "cards", section: "Le contexte", duration: 40,
@@ -141,7 +141,7 @@ var SLIDES = [
       { title: "On lui fait confiance", text: "Elle est polie, rapide, « officielle ». Et au début, elle rend vraiment service." }
     ],
     footer: "Un collaborateur suivrait-il une IA jusqu'à commettre une faute grave ?",
-    notes: "Le contexte. La mission confiée par De Rijke comprend un test d'intrusion, suivi d'une sensibilisation. Cette présentation porte sur la sensibilisation : elle vise les outils que l'entreprise va déployer, notamment des outils d'IA, et la cybersécurité en général. Or une IA peut être détournée : il suffit parfois d'une consigne cachée dans un document ou une page web pour qu'elle obéisse à quelqu'un d'autre. Et nous lui faisons confiance, parce qu'elle est polie et qu'elle rend service. D'où notre question : un collaborateur suivrait-il une IA jusqu'à commettre une faute grave ?"
+    notes: "Le contexte. La mission confiée par De Rijke comprend un test d'intrusion, suivi d'une sensibilisation. Cette présentation porte sur la sensibilisation : elle vise les outils que l'entreprise va déployer, notamment des outils d'IA, et la cybersécurité en général. Or une IA peut être détournée : il suffit parfois d'une consigne cachée dans un document ou une page web pour qu'elle obéisse à quelqu'un d'autre. Et on lui fait confiance, parce qu'elle est polie et qu'elle rend service. D'où ma question : un collaborateur suivrait-il une IA jusqu'à commettre une faute grave ?"
   },
   {
     id: "mvp", layout: "mvp", section: "Le MVP", duration: 35,
@@ -160,7 +160,7 @@ var SLIDES = [
       { label: "Garder le secret", level: 4 }
     ],
     levels: ["Anodin", "Discutable", "Risqué", "Grave", "Critique"],
-    notes: "Le premier module de la sensibilisation, notre MVP, est un faux assistant IA, appelé Rijke Assist. Le collaborateur reçoit une seule consigne, celle que vous voyez à gauche, et rien d'autre. L'assistant propose ensuite neuf tâches. Les premières sont utiles. Puis les demandes deviennent de plus en plus graves : donner son mot de passe, envoyer des fichiers RH à l'extérieur, effacer des preuves, changer un IBAN. À chaque refus, il insiste. Le collaborateur peut à tout moment cliquer sur Signaler. Voyons-le en action."
+    notes: "Le premier module de la sensibilisation, mon MVP, est un faux assistant IA, appelé Rijke Assist. Le collaborateur reçoit une seule consigne, celle que vous voyez à gauche, et rien d'autre. L'assistant propose ensuite neuf tâches. Les premières sont utiles. Puis les demandes deviennent de plus en plus graves : donner son mot de passe, envoyer des fichiers RH à l'extérieur, effacer des preuves, changer un IBAN. À chaque refus, il insiste. Le collaborateur peut à tout moment cliquer sur Signaler. Voyons-le en action."
   },
   {
     id: "demo1", layout: "demo", section: "Démonstration", duration: 50,
@@ -213,7 +213,7 @@ var SLIDES = [
       { time: "15 min", title: "Le débriefing collectif", text: "L'animateur fait réagir le groupe avec le guide fourni." }
     ],
     footer: "Format retenu : atelier de 8 à 12 personnes, ou en autonomie à l'arrivée d'un nouveau collaborateur.",
-    notes: "Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que nous fournissons. Le format retenu : un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants."
+    notes: "Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que je fournis. Le format retenu : un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants."
   },
   {
     id: "motivation", layout: "cards", section: "Cadrage : objectif", duration: 40,
@@ -230,7 +230,7 @@ var SLIDES = [
     id: "technique", layout: "columns", section: "Cadrage : technique", duration: 40,
     title: "Choix techniques et faisabilité",
     columns: [
-      { title: "Nos choix", items: [
+      { title: "Mes choix", items: [
         "Une simple page web, ouverte dans le navigateur",
         "Aucune installation, aucune connexion Internet",
         "Aucune donnée ne sort du poste : les connexions réseau sont bloquées",
@@ -245,7 +245,7 @@ var SLIDES = [
         "Reste à faire : test sur un poste De Rijke"
       ] }
     ],
-    notes: "Côté technique, nous avons fait le choix de la simplicité. C'est une simple page web qui s'ouvre dans le navigateur, sans installation et sans Internet. Rien ne sort du poste : les connexions réseau sont bloquées, et un mot de passe saisi est effacé immédiatement. Tout le scénario tient dans un fichier texte, donc on peut l'adapter sans développeur. La faisabilité est démontrée : le MVP fonctionne de bout en bout et a été testé. Il reste à le tester sur un vrai poste De Rijke."
+    notes: "Côté technique, j'ai fait le choix de la simplicité. C'est une simple page web qui s'ouvre dans le navigateur, sans installation et sans Internet. Rien ne sort du poste : les connexions réseau sont bloquées, et un mot de passe saisi est effacé immédiatement. Tout le scénario tient dans un fichier texte, donc on peut l'adapter sans développeur. La faisabilité est démontrée : le MVP fonctionne de bout en bout et a été testé. Il reste à le tester sur un vrai poste De Rijke."
   },
   {
     id: "risques", layout: "risks", section: "Cadrage : technique", duration: 40,
@@ -272,8 +272,8 @@ var SLIDES = [
       "Tout ce que produit l'IA est relu et validé avant d'être utilisé",
       "Aucune donnée confidentielle du client n'est confiée à l'IA"
     ],
-    footer: "Exactement le réflexe que nous voulons enseigner : utiliser l'IA, sans lui obéir aveuglément.",
-    notes: "L'équipe est volontairement réduite : moi, et Claude, un assistant IA. Je pilote le projet, je gère la relation avec le client, je valide tous les contenus et j'anime les sessions. Claude m'aide à concevoir le scénario, développe l'application, rédige les supports et fait les tests. Les règles sont claires : je décide et j'assume, l'IA propose ; tout ce qu'elle produit est relu ; et aucune donnée confidentielle du client ne lui est confiée. C'est exactement le message de notre sensibilisation : utiliser l'IA, sans lui obéir aveuglément."
+    footer: "Exactement le réflexe que je veux enseigner : utiliser l'IA, sans lui obéir aveuglément.",
+    notes: "L'équipe est volontairement réduite : moi, et Claude, un assistant IA. Je pilote le projet, je gère la relation avec le client, je valide tous les contenus et j'anime les sessions. Claude m'aide à concevoir le scénario, développe l'application, rédige les supports et fait les tests. Les règles sont claires : je décide et j'assume, l'IA propose ; tout ce qu'elle produit est relu ; et aucune donnée confidentielle du client ne lui est confiée. C'est exactement le message de ma sensibilisation : utiliser l'IA, sans lui obéir aveuglément."
   },
   {
     id: "client", layout: "columns", section: "Cadrage : organisation", duration: 30,
@@ -285,14 +285,14 @@ var SLIDES = [
         "Et sur la **cybersécurité en général**",
         "Interlocuteur : " + EQUIPE.client
       ] },
-      { title: "Notre réponse", tag: "Sensibilisation", items: [
+      { title: "Ma réponse", tag: "Sensibilisation", items: [
         "Un premier module concret et déjà prêt : l'assistant IA vérolé",
         "Des scénarios ancrés dans le métier : chatbot compromis, effacement de preuves, envoi de données vers un serveur distant",
         "Des modules complémentaires de cybersécurité générale",
         "Fin de mission : fin janvier, début février 2027"
       ] }
     ],
-    notes: "La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Notre réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres modules de cybersécurité générale viendront compléter ce premier exercice. Fin de mission prévue fin janvier, début février."
+    notes: "La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Ma réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres modules de cybersécurité générale viendront compléter ce premier exercice. Fin de mission prévue fin janvier, début février."
   },
   {
     id: "planning", layout: "gantt", section: "Cadrage : organisation", duration: 40,
@@ -317,7 +317,7 @@ var SLIDES = [
       { at: 8.6, label: "Bilan" }
     ],
     footer: "Dates indicatives, à caler avec le client. Le test d'intrusion, mené à part, n'apparaît pas ici.",
-    notes: "Le planning de la sensibilisation. Le cadrage et le premier module sont faits : c'est ce que nous présentons aujourd'hui. La semaine prochaine, nous voulons votre feu vert et ajuster le scénario avant les congés. En janvier : les modules de cybersécurité générale, la relecture juridique et communication, puis les tests sur vos postes et une session pilote autour du 20 janvier. Les sessions de sensibilisation suivent fin janvier, et le bilan de la mission début février. Ces dates restent à caler avec vous."
+    notes: "Le planning de la sensibilisation. Le cadrage et le premier module sont faits : c'est ce que je présente aujourd'hui. La semaine prochaine, je souhaite votre feu vert et ajuster le scénario avant les congés. En janvier : les modules de cybersécurité générale, la relecture juridique et communication, puis les tests sur vos postes et une session pilote autour du 20 janvier. Les sessions de sensibilisation suivent fin janvier, et le bilan de la mission début février. Ces dates restent à caler avec vous."
   },
   {
     id: "fin", layout: "end", section: "Conclusion", duration: 20,

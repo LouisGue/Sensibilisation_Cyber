@@ -371,7 +371,7 @@
           return '<div class="member' + (m.ai ? " ai" : "") + '"><div class="avatar">' + esc(initials) + "</div>" +
             '<div class="m-name">' + fmt(m.name) + '</div><div class="m-role">' + fmt(m.role) + '</div><p>' + fmt(m.tasks) + "</p></div>";
         }).join("") + "</div>" +
-        (s.rules ? '<div class="rules"><h3>Nos règles</h3><ul>' + s.rules.map(function (r) { return "<li>" + fmt(r) + "</li>"; }).join("") + "</ul></div>" : "") + "</div>" +
+        (s.rules ? '<div class="rules"><h3>Mes règles</h3><ul>' + s.rules.map(function (r) { return "<li>" + fmt(r) + "</li>"; }).join("") + "</ul></div>" : "") + "</div>" +
         (s.footer ? '<div class="footer-line">' + fmt(s.footer) + "</div>" : "");
     },
     gantt: function (s) {

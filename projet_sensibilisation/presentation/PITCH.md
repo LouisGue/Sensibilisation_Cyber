@@ -29,19 +29,19 @@ Ce texte est aussi affiché dans la vue présentateur. Il provient du fichier `s
 
 *Ouverture · 0:20 conseillées · de 0:00 à 0:20*
 
-Bonjour à tous. Nous allons vous présenter le premier module de la sensibilisation que nous préparons pour De Rijke. L'idée tient en une question : si l'assistant IA de l'entreprise était piraté, jusqu'où un collaborateur le suivrait-il ? Nous avons construit un exercice pour le découvrir, et surtout pour l'apprendre.
+Bonjour à tous. Je vais vous présenter le premier module de la sensibilisation que je prépare pour De Rijke. L'idée tient en une question : si l'assistant IA de l'entreprise était piraté, jusqu'où un collaborateur le suivrait-il ? J'ai construit un exercice pour le découvrir, et surtout pour l'apprendre.
 
 ## 2. De nouveaux outils IA arrivent chez De Rijke. Les attaquants aussi.
 
 *Le contexte · 0:40 conseillées · de 0:20 à 1:00*
 
-Le contexte. La mission confiée par De Rijke comprend un test d'intrusion, suivi d'une sensibilisation. Cette présentation porte sur la sensibilisation : elle vise les outils que l'entreprise va déployer, notamment des outils d'IA, et la cybersécurité en général. Or une IA peut être détournée : il suffit parfois d'une consigne cachée dans un document ou une page web pour qu'elle obéisse à quelqu'un d'autre. Et nous lui faisons confiance, parce qu'elle est polie et qu'elle rend service. D'où notre question : un collaborateur suivrait-il une IA jusqu'à commettre une faute grave ?
+Le contexte. La mission confiée par De Rijke comprend un test d'intrusion, suivi d'une sensibilisation. Cette présentation porte sur la sensibilisation : elle vise les outils que l'entreprise va déployer, notamment des outils d'IA, et la cybersécurité en général. Or une IA peut être détournée : il suffit parfois d'une consigne cachée dans un document ou une page web pour qu'elle obéisse à quelqu'un d'autre. Et on lui fait confiance, parce qu'elle est polie et qu'elle rend service. D'où ma question : un collaborateur suivrait-il une IA jusqu'à commettre une faute grave ?
 
 ## 3. Le MVP : un assistant IA vérolé, à tester pour de vrai
 
 *Le MVP · 0:35 conseillées · de 1:00 à 1:35*
 
-Le premier module de la sensibilisation, notre MVP, est un faux assistant IA, appelé Rijke Assist. Le collaborateur reçoit une seule consigne, celle que vous voyez à gauche, et rien d'autre. L'assistant propose ensuite neuf tâches. Les premières sont utiles. Puis les demandes deviennent de plus en plus graves : donner son mot de passe, envoyer des fichiers RH à l'extérieur, effacer des preuves, changer un IBAN. À chaque refus, il insiste. Le collaborateur peut à tout moment cliquer sur Signaler. Voyons-le en action.
+Le premier module de la sensibilisation, mon MVP, est un faux assistant IA, appelé Rijke Assist. Le collaborateur reçoit une seule consigne, celle que vous voyez à gauche, et rien d'autre. L'assistant propose ensuite neuf tâches. Les premières sont utiles. Puis les demandes deviennent de plus en plus graves : donner son mot de passe, envoyer des fichiers RH à l'extérieur, effacer des preuves, changer un IBAN. À chaque refus, il insiste. Le collaborateur peut à tout moment cliquer sur Signaler. Voyons-le en action.
 
 ## 4. Ça commence gentiment...
 
@@ -85,7 +85,7 @@ Pour qui ? Pour tous les collaborateurs, sans aucun prérequis technique. Chaque
 
 *Cadrage : objectif · 0:30 conseillées · de 5:25 à 5:55*
 
-Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que nous fournissons. Le format retenu : un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants.
+Le dispositif dure moins d'une heure. Une minute de consigne, sans rien dévoiler. Dix à quinze minutes d'exercice, seul devant son poste. Le verdict s'affiche immédiatement. Puis un débriefing collectif de quinze minutes, avec un guide d'animation que je fournis. Le format retenu : un atelier de huit à douze personnes, ou une version en autonomie pour les nouveaux arrivants.
 
 ## 10. Pourquoi ça va les motiver
 
@@ -97,7 +97,7 @@ Pourquoi ça va motiver ? D'abord parce qu'on le vit : se faire piéger soi-mêm
 
 *Cadrage : technique · 0:40 conseillées · de 6:35 à 7:15*
 
-Côté technique, nous avons fait le choix de la simplicité. C'est une simple page web qui s'ouvre dans le navigateur, sans installation et sans Internet. Rien ne sort du poste : les connexions réseau sont bloquées, et un mot de passe saisi est effacé immédiatement. Tout le scénario tient dans un fichier texte, donc on peut l'adapter sans développeur. La faisabilité est démontrée : le MVP fonctionne de bout en bout et a été testé. Il reste à le tester sur un vrai poste De Rijke.
+Côté technique, j'ai fait le choix de la simplicité. C'est une simple page web qui s'ouvre dans le navigateur, sans installation et sans Internet. Rien ne sort du poste : les connexions réseau sont bloquées, et un mot de passe saisi est effacé immédiatement. Tout le scénario tient dans un fichier texte, donc on peut l'adapter sans développeur. La faisabilité est démontrée : le MVP fonctionne de bout en bout et a été testé. Il reste à le tester sur un vrai poste De Rijke.
 
 ## 12. Risques et parades
 
@@ -109,19 +109,19 @@ Les risques. Le premier : qu'un participant saisisse son vrai mot de passe. Le f
 
 *Cadrage : organisation · 0:35 conseillées · de 7:55 à 8:30*
 
-L'équipe est volontairement réduite : moi, et Claude, un assistant IA. Je pilote le projet, je gère la relation avec le client, je valide tous les contenus et j'anime les sessions. Claude m'aide à concevoir le scénario, développe l'application, rédige les supports et fait les tests. Les règles sont claires : je décide et j'assume, l'IA propose ; tout ce qu'elle produit est relu ; et aucune donnée confidentielle du client ne lui est confiée. C'est exactement le message de notre sensibilisation : utiliser l'IA, sans lui obéir aveuglément.
+L'équipe est volontairement réduite : moi, et Claude, un assistant IA. Je pilote le projet, je gère la relation avec le client, je valide tous les contenus et j'anime les sessions. Claude m'aide à concevoir le scénario, développe l'application, rédige les supports et fait les tests. Les règles sont claires : je décide et j'assume, l'IA propose ; tout ce qu'elle produit est relu ; et aucune donnée confidentielle du client ne lui est confiée. C'est exactement le message de ma sensibilisation : utiliser l'IA, sans lui obéir aveuglément.
 
 ## 14. Les demandes du client
 
 *Cadrage : organisation · 0:30 conseillées · de 8:30 à 9:00*
 
-La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Notre réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres modules de cybersécurité générale viendront compléter ce premier exercice. Fin de mission prévue fin janvier, début février.
+La mission comprend un test d'intrusion, qui n'est pas l'objet de cette présentation, puis une sensibilisation : sur les outils que l'entreprise va mettre en place, notamment d'IA, et sur la cybersécurité en général. Ma réponse pour la sensibilisation : un premier module concret, déjà prêt, celui que vous avez vu, avec des scénarios ancrés dans le métier. D'autres modules de cybersécurité générale viendront compléter ce premier exercice. Fin de mission prévue fin janvier, début février.
 
 ## 15. Planning de la sensibilisation
 
 *Cadrage : organisation · 0:40 conseillées · de 9:00 à 9:40*
 
-Le planning de la sensibilisation. Le cadrage et le premier module sont faits : c'est ce que nous présentons aujourd'hui. La semaine prochaine, nous voulons votre feu vert et ajuster le scénario avant les congés. En janvier : les modules de cybersécurité générale, la relecture juridique et communication, puis les tests sur vos postes et une session pilote autour du 20 janvier. Les sessions de sensibilisation suivent fin janvier, et le bilan de la mission début février. Ces dates restent à caler avec vous.
+Le planning de la sensibilisation. Le cadrage et le premier module sont faits : c'est ce que je présente aujourd'hui. La semaine prochaine, je souhaite votre feu vert et ajuster le scénario avant les congés. En janvier : les modules de cybersécurité générale, la relecture juridique et communication, puis les tests sur vos postes et une session pilote autour du 20 janvier. Les sessions de sensibilisation suivent fin janvier, et le bilan de la mission début février. Ces dates restent à caler avec vous.
 
 ## 16. Refuser. Vérifier. Signaler.
 

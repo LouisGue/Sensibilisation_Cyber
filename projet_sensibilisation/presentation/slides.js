@@ -26,7 +26,7 @@ var EQUIPE = {
  */
 /* Deux formats de la même vidéo : le navigateur prend le premier qu'il sait lire
    (WebM pour Firefox et Chromium sous Linux, MP4 pour Edge, Chrome et Safari). */
-var VIDEO = ["../demo/demo_assistant_IA.webm", "../demo/demo_assistant_IA.mp4"];
+var VIDEO = ["video/demo_assistant_IA.webm", "video/demo_assistant_IA.mp4"];
 
 var CLIPS = {
   confiance: {

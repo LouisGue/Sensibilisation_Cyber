@@ -13,7 +13,7 @@ Diaporama de la revue de cadrage du volet sensibilisation (environ 10 minutes), 
 | `engine.js`, `audience.js`, `presentateur.js`, `style.css` | Moteur et mise en page (rien à modifier) |
 | `PITCH.md` | Le pitch complet, à lire ou à imprimer |
 
-La vidéo utilisée est `../demo/demo_assistant_IA.mp4` : gardez le dossier `projet_sensibilisation` entier.
+La vidéo est dans le sous-dossier `video/` (formats WebM et MP4) : gardez le dossier `presentation` entier.
 
 ## Utilisation en double écran
 

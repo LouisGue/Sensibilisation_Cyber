@@ -129,7 +129,7 @@
 
     // Si aucune source ne peut être lue, on l'affiche clairement au lieu d'un écran noir.
     var err = el("div", "clip-error");
-    err.innerHTML = "<strong>Vidéo illisible</strong><span>Vérifiez que le dossier <code>demo</code> est bien à côté du dossier <code>presentation</code>, " +
+    err.innerHTML = "<strong>Vidéo illisible</strong><span>Vérifiez que le dossier <code>video</code> est bien dans le dossier <code>presentation</code>, " +
       "ou ouvrez la présentation dans un autre navigateur (Chrome, Edge ou Firefox récent).</span>";
     frame.appendChild(err);
     function showError() { frame.classList.add("has-error"); }
